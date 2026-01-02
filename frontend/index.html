@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Antrian Rumah Sakit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <h2>🏥 Antrian Rumah Sakit</h2>
+    <p class="subtitle">Silakan ambil nomor antrian Anda</p>
+
+    <input id="nama" type="text" placeholder="Nama Pasien">
+
+    <select id="poli">
+      <option value="">-- Pilih Poli --</option>
+      <option value="umum">Poli Umum</option>
+      <option value="gigi">Poli Gigi</option>
+      <option value="anak">Poli Anak</option>
+    </select>
+
+    <button onclick="ambilAntrian()">Ambil Antrian</button>
+
+    <p id="hasil" class="hasil"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
